@@ -219,11 +219,6 @@ function App() {
         ctx.fillStyle = textStyle.color;
         ctx.fillText(textStyle.text, 0, 0);
       }
-        ctx.save();
-        ctx.fillStyle = `rgba(0, 0, 0, ${0.1 + (i / textStyle.depth) * 0.3})`;
-        ctx.fillText(textStyle.text, i * 2, i * 2);
-        ctx.restore();
-      }
       
       // Restore context
       ctx.restore();
