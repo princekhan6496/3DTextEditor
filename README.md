@@ -93,14 +93,6 @@ Hey there! 👋 Welcome to this neat little web app that lets you get super crea
 
 ---
 
-## 🖱️ Mouse & Touch Gestures
-
-- **Drag**: Click/touch the text and move it.
-- **Resize** *(if enabled with a corner handle)*: Drag the bottom-right circular handle.
-- **Rotate** *(if enabled)*: Drag the top circular rotate handle to spin the text.
-- **Prevent accidental selection**: The text is non-selectable while dragging for a smooth feel.
-
----
 
 ## 💻 Playing Around Locally (For Developers)
 
@@ -151,36 +143,9 @@ npm start
 
 ---
 
-## 📦 Project Structure (suggested)
-
-```
-src/
-├─ components/
-│  ├─ EditableText.tsx         # Draggable/Resizable/Rotatable text
-│  └─ ControlsPanel.tsx        # Left-side sliders & inputs
-├─ App.tsx                     # Upload, preview, export logic
-├─ index.css                   # Tailwind directives
-└─ main.tsx / index.tsx        # React entry
-```
 
 ---
 
-## 🧩 Integration Notes
-
-- The preview container should be `position: relative;` so the text can be absolutely placed.
-- Use a function like `generate3DTextStyle()` to translate your UI state into CSS transforms, shadows, stroke, etc.
-- Keep text state in a single source (e.g., `textStyle`) and update it from both the **left panel** and **direct manipulation** (drag/resize/rotate).
-- For consistent units, prefer **px** for draggable positions and convert to **%** only if needed.
-
----
-
-## 🛠️ Troubleshooting
-
-- **Nothing happens when I drag**: Ensure the text layer has `pointer-events` enabled and `touch-action: none;` for touch devices.
-- **Text looks blurry**: Use whole pixel values for position/size or enable `will-change: transform;`.
-- **Tailwind classes not applying**: Confirm the `content` paths in `tailwind.config.js` include your `src` files.
-
----
 
 ## 📝 License
 
